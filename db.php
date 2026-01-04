@@ -1,13 +1,13 @@
 <?php
-$servername = "localhost:3302";
-$username = "prabha";  
-$password = "yat9045";  
-$dbname = "common_booking";
+// $servername = "localhost:3302";
+// $username = "prabha";  
+// $password = "yat9045";  
+// $dbname = "common_booking";
 
-// $servername = "localhost:3306";
-// $username = "tabehbss_ambenglish";  
-// $password = "goFattall63!";  
-// $dbname = "tabehbss_ambigapuram_english";
+$servername = "localhost:3306";
+$username = "tabehbss_userbooking";  
+$password = "goFattall63!";  
+$dbname = "tabehbss_common_booking";
 
 
 // Create connection

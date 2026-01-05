@@ -1,19 +1,9 @@
-.fieldlinebreak {
-  height: 10px;
-}
-.namelinebreak {
-  height: 5px;
-}
 
 input,label {  font-size: 1.2vw;
-  color:aliceblue;
+  color:rgb(53, 57, 61);
 }
 
-span {  font-size: 1vw;
-}
-
-input {
-  color:rgb(36, 37, 37);
+span {  font-size: 1.2vw;
 }
 
 
@@ -24,37 +14,6 @@ h2 {
   font-size: 1.6vw;
 }
 
-.labelleftmargin {
-  display: inline-block;
-  width: 260px;
-  text-align: right;
-  padding-right: 10px;
-  color: rgb(230, 218, 216);
-}
-.labelinfo {
-  display: inline-block;
-  width: 700px;
-  text-align: left;
-  font-style: italic;
-  color: rgb(115, 214, 115);
-}
-
-.textleftmargin {
-  margin-left: 300px;
-  position: absolute; 
-}
-
-.buttonleftmargin {
-  display: inline-block;
-  margin-left: 160px;
-  width: 200px;
-  text-align: center;
-}
-
-
-body {
-  background-color: #18192d;
-}
-.blueheading {
-  color: blue;
+.radio-label {
+  font-size: 2vw; /* Adjusts font size based on viewport width */
 }

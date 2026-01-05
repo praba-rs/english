@@ -48,102 +48,138 @@ $conn->close();
         include 'header_assets.php';
         ?>
     </head>
-    <body>
-        <br>
-        <div class="container bg-dark"><br>
-        <h1 class="text-info">English, Softskill and Personality Development (Ambigapuram)</h1>
-        <h2 class="text-primary" >Please provide your details</h2>
-        <hr class="text-light">
-        <?php
-            if ($showwait===1)
-            {
-            echo '<h3><span style="border: 1px solid black; padding: 10px;background-color: yellow;">We have reached the maximum limit. We are accepting entries for Waitlist. 
-            Waitlist will be confirmed against cancellations.<br> </span></h3>';
-            }
-        ?>
-            <form action="process_reservation.php" method="post">
-                <label for="studentname"  class="labelleftmargin">Full name</label>
-                <input type="text" id="studentname" name="studentname" minlength="3" maxlength="45" class="ss" required >
-                <label class="labelinfo"></label>
-                <div class="fieldlinebreak"><br></div>
+    <body class="bg-light">
 
-                <label for="gender"  class="labelleftmargin">Gender</label>
-                <input name="gender" type="radio" id="gender" value="M" checked=checked"/> <label>Male</label>&nbsp;&nbsp;&nbsp;
-                <input name="gender" type="radio" id="gender" value="F" />  <label>Female</label>
-                <label class="labelinfo"></label>
-                <div class="fieldlinebreak"><br></div>
+        <div class="container mt-5">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">English, Softskill and Personality Development (Ambigapuram)</h4>
+                </div>
+                <div class="card-body">
+                    <div class="row mb-12 align-items-center">
 
-                <label for="dateofbirth"  class="labelleftmargin">Date of Birth</label>
-                <input type="date" id="dateofbirth" name="dateofbirth" required >
-                <label class="labelinfo"></label>
-                <div class="fieldlinebreak"><br></div>
+                        <?php
+                            if ($showwait===1)
+                            {
+                            echo '<h3><span style="border: 1px solid black; padding: 10px;background-color: yellow;">We have reached the maximum limit. We are accepting entries for Waitlist. 
+                            Waitlist will be confirmed against cancellations.<br> </span></h3>';
+                            }
+                        ?>
+                    </div>
 
+                    <form action="process_reservation.php" method="post">
 
-                <label for="unistream"  class="labelleftmargin">Enter the graduation major</label>
-                <input type="text" id="unistream" name="unistream" minlength="2" maxlength="45" class="ss"  >
-                <label class="labelinfo">(e.g. BA, BCom, BSc, BE etc)</label>
-                <div class="fieldlinebreak"><br></div>
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="studentname" >Name</label>
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Enter your name"  id="studentname" name="studentname" minlength="3" maxlength="45" required>
+                            </div>
+                        </div>            
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="gender" >Gender</label>
+                            <div class="col-md-9">
+                                <input name="gender" type="radio" id="gender" value="M" checked=checked"/> <label>Male</label>&nbsp;&nbsp;&nbsp;
+                                <input name="gender" type="radio" id="gender" value="F" />  <label>Female</label>
+                            </div>
+                        </div>            
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="dateofbirth" >Date of Birth</label>
+                            <div class="col-md-3">
+                                <input type="date" class="form-control" id="dateofbirth" name="dateofbirth" >
+                            </div>
+                        </div>            
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="unistream" >Enter the graduation major</label>
+                            <div class="col-md-3">
+                                <input type="text" class="form-control" id="unistream" name="unistream" minlength="2" maxlength="45" placeholder="e.g BA, BCom, BSc, BE etc" required>
+                            </div>
+                        </div>            
 
-                <label for="uniyear"  class="labelleftmargin">Current status of Uni</label>
-                <input name="uniyear" type="radio" id="uniyear" value="1" checked=checked"/> <label>First year </label>&nbsp;&nbsp;&nbsp;
-                <input name="uniyear" type="radio" id="uniyear" value="2" />  <label>Second year </label>&nbsp;&nbsp;&nbsp;
-                <input name="uniyear" type="radio" id="uniyear" value="3" />  <label>Third year </label>&nbsp;&nbsp;&nbsp;
-                <input name="uniyear" type="radio" id="uniyear" value="4" />  <label>Fourth year </label>&nbsp;&nbsp;&nbsp;
-                <input name="uniyear" type="radio" id="uniyear" value="C" />  <label>Completed</label>
-                <label class="labelinfo"></label>
-                <div class="fieldlinebreak"><br></div>
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="uniyear" >Current status of Uni</label>
+                            <div class="col-md-9">
+                                <input name="uniyear" type="radio" id="uniyear" value="1" checked=checked"/> <label>First year </label>&nbsp;&nbsp;&nbsp;
+                                <input name="uniyear" type="radio" id="uniyear" value="2" />  <label>Second year </label>&nbsp;&nbsp;&nbsp;
+                                <input name="uniyear" type="radio" id="uniyear" value="3" />  <label>Third year </label>&nbsp;&nbsp;&nbsp;
+                                <input name="uniyear" type="radio" id="uniyear" value="4" />  <label>Fourth year </label>&nbsp;&nbsp;&nbsp;
+                                <input name="uniyear" type="radio" id="uniyear" value="C" />  <label>Completed</label>
+                            </div>
+                        </div>  
 
-                <label for="phone" class="labelleftmargin">Phone number</label>
-                <input type="text" id="phone" name="phone" required maxlength="20">
-                <label class="labelinfo">Enter the phone number with Whatapp</label>
-                <div class="fieldlinebreak"><br></div>                
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="phone" >Phone number</label>
+                            <div class="col-md-3">
+                                <input type="text" class="form-control" id="phone" name="phone" minlength="10" maxlength="20" placeholder="Enter the phone number with Whatapp" required>
+                            </div>
+                        </div>     
 
-                <label for="email" class="labelleftmargin">Email</label>
-                <input type="email" id="email" name="email" minlength="10" maxlength="100" >
-                <label class="labelinfo">Enter email id , if available</label>
-                <div class="fieldlinebreak"><br></div>
-                <hr>
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="email" >Email</label>
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" id="email" name="email" maxlength="100" placeholder="Enter email id , if available">
+                            </div>
+                        </div>     
 
-                <br>
-                <label for="mothername"  class="labelleftmargin">Mother's name</label>
-                <input type="text" id="mothername" name="mothername" minlength="3" maxlength="45" required >
-                <label class="labelinfo">Enter the name of your mother</label>
-                <div class="fieldlinebreak"><br></div>
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="mothername" >Mother's name</label>
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" id="mothername" name="mothername" minlength="3" maxlength="45" placeholder="Enter the name of your mother">
+                            </div>
+                        </div>     
 
-                <label for="fathername"  class="labelleftmargin">Father's name</label>
-                <input type="text" id="fathername" name="fathername" minlength="3" maxlength="45" required >
-                <label class="labelinfo">Enter the name of your father</label>
-                <div class="fieldlinebreak"><br></div>
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="fathername" >Father's name</label>
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" id="fathername" name="fathername" minlength="3" maxlength="45" placeholder="Enter the name of your father">
+                            </div>
+                        </div>     
 
-                <h3>Address details</h3>
-                <label for="street"  class="labelleftmargin">Street</label>
-                <input name="street" type="radio" id="street" value="N" checked=checked"/> <label>North Street</label>&nbsp;&nbsp;&nbsp;
-                <input name="street" type="radio" id="street" value="S" />  <label>South Street</label>
-                <label class="labelinfo"></label>
-                <div class="fieldlinebreak"><br></div>
+                        <div class="row mb-12 align-items-center">
+                            <h4>Address details</h4>
+                        </div>   
 
-                <label for="housenumber" class="labelleftmargin">House number</label>
-                <input type="text" id="housenumber" name="housenumber" required maxlength="20">
-                <label class="labelinfo"></label>
-                <div class="fieldlinebreak"><br></div>                
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="street" >Street</label>
+                            <div class="col-md-9">
+                                <input name="street" type="radio" id="street" value="N" checked=checked"/> <label>North Street</label>&nbsp;&nbsp;&nbsp;
+                                <input name="street" type="radio" id="street" value="S" />  <label>South Street</label>
+                            </div>
+                        </div>     
 
-                <div class="fieldlinebreak"><br></div>
-        
-                <input type="hidden" name="waitlist" value="<?php echo $showwait; ?>">
-                <input type="submit" onclick="return validate();" value="Save" id="btnSave" class="buttonleftmargin btn btn-primary">  
-                <hr class="text-light">
-                <br>
-                <span class="text-light">
-                    <p>
-                    Dear All <br>
-                    I am planning this weekly class to improve the self confidence and build softskills.
-                    This will help you in speaking with connfidence in English. This will also help you to prepare for interviews and hopefully secure a good job.<br><br>
-                    There will be weekly one class for an hour.
-                    <h3>Timing will be every sunday 6pm.</h3>
-                    </p>
-                    <p>Please enter all the details and i will get in touch with you.</p>
-                </span>
-            </form>        
+                        <div class="row mb-3 align-items-center">
+                            <label class="col-md-3 col-form-label fw-bold" for="housenumber" >House number</label>
+                            <div class="col-md-3">
+                                <input type="text" class="form-control" id="housenumber" name="housenumber" required maxlength="20 placeholder="Enter House number">
+                            </div>
+                        </div>     
+
+                
+                        <input type="hidden" name="waitlist" value="<?php echo $showwait; ?>">
+                        <div class="row mb-3 align-items-center">
+                            <div class="col-md-3">
+                            </div> 
+                            <div class="col-md-6">
+                                <input type="submit" onclick="return validate();" value="Save" id="btnSave" class="btn btn-primary  w-100"> 
+                            </div> 
+                        </div>
+                        <hr class="text-light">
+                        <br>
+                        <div class="row mb-12 align-items-center bg-info fs-4">
+                                <p>
+                                Dear All <br>
+                                I am planning this weekly class to improve the self confidence and build softskills.
+                                This will help you in speaking with connfidence in English. This will also help you to prepare for interviews and hopefully secure a good job.<br><br>
+                                The class will be held once a week. Duration of class will be around an hour.
+                                <h3>Timing will be every sunday 6pm.</h3>
+                                </p>
+                                <p>Please enter all the details and i will get in touch with you.</p>
+                        </div>                 
+
+                    </form>       
+
+                </div>
+
+            </div>
         </div>
         
     </body> 
